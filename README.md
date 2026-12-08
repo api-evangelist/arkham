@@ -72,34 +72,35 @@ Arkham Intelligence operates a production-grade blockchain intelligence platform
 
 Everything profiled for Arkham is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/arkham/](https://apis.io/providers/arkham/)** — or go straight to one of the APIs or properties below.
 
-### APIs (26)
+### APIs (27)
 
-- [Arkham Arkm API](https://apis.io/apis/arkham/arkham-arkm-api/) — The Arkm API from Arkham — 1 operation(s) for arkm.
-- [Arkham Balances API](https://apis.io/apis/arkham/arkham-balances-api/) — The Balances API from Arkham — 4 operation(s) for balances.
-- [Arkham Chains API](https://apis.io/apis/arkham/arkham-chains-api/) — The Chains API from Arkham — 1 operation(s) for chains.
-- [Arkham Cluster API](https://apis.io/apis/arkham/arkham-cluster-api/) — The Cluster API from Arkham — 1 operation(s) for cluster.
-- [Arkham Counterparties API](https://apis.io/apis/arkham/arkham-counterparties-api/) — The Counterparties API from Arkham — 2 operation(s) for counterparties.
-- [Arkham Flow API](https://apis.io/apis/arkham/arkham-flow-api/) — The Flow API from Arkham — 2 operation(s) for flow.
-- [Arkham History API](https://apis.io/apis/arkham/arkham-history-api/) — The History API from Arkham — 2 operation(s) for history.
-- [Arkham Intelligence API](https://apis.io/apis/arkham/arkham-intelligence-api/) — The Intelligence API from Arkham — 21 operation(s) for intelligence.
-- [Arkham Loans API](https://apis.io/apis/arkham/arkham-loans-api/) — The Loans API from Arkham — 2 operation(s) for loans.
-- [Arkham Networks API](https://apis.io/apis/arkham/arkham-networks-api/) — The Networks API from Arkham — 2 operation(s) for networks.
-- [Arkham Polymarket API](https://apis.io/apis/arkham/arkham-polymarket-api/) — The Polymarket API from Arkham — 20 operation(s) for polymarket.
-- [Arkham Portfolio API](https://apis.io/apis/arkham/arkham-portfolio-api/) — The Portfolio API from Arkham — 4 operation(s) for portfolio.
-- [Arkham Swaps API](https://apis.io/apis/arkham/arkham-swaps-api/) — The Swaps API from Arkham — 1 operation(s) for swaps.
-- [Arkham Tag API](https://apis.io/apis/arkham/arkham-tag-api/) — The Tag API from Arkham — 2 operation(s) for tag.
-- [Arkham Token API](https://apis.io/apis/arkham/arkham-token-api/) — The Token API from Arkham — 17 operation(s) for token.
-- [Arkham Transfers API](https://apis.io/apis/arkham/arkham-transfers-api/) — The Transfers API from Arkham — 5 operation(s) for transfers.
-- [Arkham Tx API](https://apis.io/apis/arkham/arkham-tx-api/) — The Tx API from Arkham — 1 operation(s) for tx.
-- [Arkham Volume API](https://apis.io/apis/arkham/arkham-volume-api/) — The Volume API from Arkham — 2 operation(s) for volume.
-- [Arkham Ws API](https://apis.io/apis/arkham/arkham-ws-api/) — The Ws API from Arkham — 8 operation(s) for ws.
 - [Arkham Search API](https://apis.io/apis/arkham/arkham-search-api/) — The Search API from Arkham — 1 operation(s) for search.
 - [Arkham Analytics API](https://apis.io/apis/arkham/arkham-analytics-api/) — The Analytics API from Arkham, for analytics.
 - [Arkham Hypercore API](https://apis.io/apis/arkham/arkham-hypercore-api/) — The Hypercore API from Arkham, for hypercore.
 - [Arkham Risk API](https://apis.io/apis/arkham/arkham-risk-api/) — The Risk API from Arkham, for risk.
 - [Arkham Subscription API](https://apis.io/apis/arkham/arkham-subscription-api/) — The Subscription API from Arkham, for subscription.
 - [Arkham User API](https://apis.io/apis/arkham/arkham-user-api/) — The User API from Arkham, for user.
-- [Arkham Market Data API](https://apis.io/apis/arkham/arkham-market-data-api/) — The Market Data API from Arkham, for market data.
+- [Arkham Org API](https://apis.io/apis/arkham/arkham-org-api/) — The Org API from Arkham — 2 operation(s) for org.
+- [Arkham Arkm API](https://apis.io/apis/arkham/arkham-arkm-api/) — The Arkm API from Arkham — 1 operation(s) for arkm.
+- [Arkham Balances API](https://apis.io/apis/arkham/arkham-balances-api/) — The Balances API from Arkham — 8 operation(s) for balances.
+- [Arkham Chains API](https://apis.io/apis/arkham/arkham-chains-api/) — The Chains API from Arkham — 1 operation(s) for chains.
+- [Arkham Cluster API](https://apis.io/apis/arkham/arkham-cluster-api/) — The Cluster API from Arkham — 2 operation(s) for cluster.
+- [Arkham Counterparties API](https://apis.io/apis/arkham/arkham-counterparties-api/) — The Counterparties API from Arkham — 4 operation(s) for counterparties.
+- [Arkham Flow API](https://apis.io/apis/arkham/arkham-flow-api/) — The Flow API from Arkham — 4 operation(s) for flow.
+- [Arkham History API](https://apis.io/apis/arkham/arkham-history-api/) — The History API from Arkham — 4 operation(s) for history.
+- [Arkham Intelligence API](https://apis.io/apis/arkham/arkham-intelligence-api/) — The Intelligence API from Arkham — 37 operation(s) for intelligence.
+- [Arkham Loans API](https://apis.io/apis/arkham/arkham-loans-api/) — The Loans API from Arkham — 4 operation(s) for loans.
+- [Arkham Market Data API](https://apis.io/apis/arkham/arkham-market-data-api/) — The Market Data API from Arkham — 2 operation(s) for market data.
+- [Arkham Networks API](https://apis.io/apis/arkham/arkham-networks-api/) — The Networks API from Arkham — 3 operation(s) for networks.
+- [Arkham Polymarket API](https://apis.io/apis/arkham/arkham-polymarket-api/) — The Polymarket API from Arkham — 37 operation(s) for polymarket.
+- [Arkham Portfolio API](https://apis.io/apis/arkham/arkham-portfolio-api/) — The Portfolio API from Arkham — 8 operation(s) for portfolio.
+- [Arkham Swaps API](https://apis.io/apis/arkham/arkham-swaps-api/) — The Swaps API from Arkham — 1 operation(s) for swaps.
+- [Arkham Tag API](https://apis.io/apis/arkham/arkham-tag-api/) — The Tag API from Arkham — 4 operation(s) for tag.
+- [Arkham Token API](https://apis.io/apis/arkham/arkham-token-api/) — The Token API from Arkham — 32 operation(s) for token.
+- [Arkham Transfers API](https://apis.io/apis/arkham/arkham-transfers-api/) — The Transfers API from Arkham — 5 operation(s) for transfers.
+- [Arkham Tx API](https://apis.io/apis/arkham/arkham-tx-api/) — The Tx API from Arkham — 2 operation(s) for tx.
+- [Arkham Volume API](https://apis.io/apis/arkham/arkham-volume-api/) — The Volume API from Arkham — 4 operation(s) for volume.
+- [Arkham Ws API](https://apis.io/apis/arkham/arkham-ws-api/) — The Ws API from Arkham — 8 operation(s) for ws.
 
 ### Published properties
 
@@ -122,6 +123,37 @@ Model Context Protocol servers that expose the API to agents.
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Arkham Agentic Access](https://apis.io/agentic-access/arkham/arkham-agentic-access/)
+
+#### JSON Schema (61)
+
+The data models the API reads and writes.
+
+- [AddressEnriched](https://apis.io/schemas/arkham/arkham-address-enriched/)
+- [AddressLoanBalancesResponse](https://apis.io/schemas/arkham/arkham-address-loan-balances-response/)
+- [AnalyticsResponse](https://apis.io/schemas/arkham/arkham-analytics-response/)
+- [ArkhamTokensResponse](https://apis.io/schemas/arkham/arkham-arkham-tokens-response/)
+- [BatchAddressEnrichedResponse](https://apis.io/schemas/arkham/arkham-batch-address-enriched-response/)
+- [BatchAllAddressEnrichedResponse](https://apis.io/schemas/arkham/arkham-batch-all-address-enriched-response/)
+- [BatchAllAddressResponse](https://apis.io/schemas/arkham/arkham-batch-all-address-response/)
+- [Chain](https://apis.io/schemas/arkham/arkham-chain/)
+- [ClusterSummary](https://apis.io/schemas/arkham/arkham-cluster-summary/)
+- [CountSnapshot](https://apis.io/schemas/arkham/arkham-count-snapshot/)
+- [Counterparty](https://apis.io/schemas/arkham/arkham-counterparty/)
+- [CreateStreamV2Response](https://apis.io/schemas/arkham/arkham-create-stream-v2-response/)
+- [CreateWebSocketSessionResponse](https://apis.io/schemas/arkham/arkham-create-web-socket-session-response/)
+- [CreditUsagePeriod](https://apis.io/schemas/arkham/arkham-credit-usage-period/)
+- [EnrichedContract](https://apis.io/schemas/arkham/arkham-enriched-contract/)
+- [EnrichedSwaps](https://apis.io/schemas/arkham/arkham-enriched-swaps/)
+- [EnrichedTransfer](https://apis.io/schemas/arkham/arkham-enriched-transfer/)
+- [EnrichedTransfers](https://apis.io/schemas/arkham/arkham-enriched-transfers/)
+- [EntityBalancesResponse](https://apis.io/schemas/arkham/arkham-entity-balances-response/)
+- [EntityLoansBalancesResponse](https://apis.io/schemas/arkham/arkham-entity-loans-balances-response/)
+- [FlowSnapshot](https://apis.io/schemas/arkham/arkham-flow-snapshot/)
+- [GetAddressBalancesResponse](https://apis.io/schemas/arkham/arkham-get-address-balances-response/)
+- [GetAltcoinIndexResponse](https://apis.io/schemas/arkham/arkham-get-altcoin-index-response/)
+- [GetRiskScoreAddressBatchRequest](https://apis.io/schemas/arkham/arkham-get-risk-score-address-batch-request/)
+- [GetRiskScoreAddressPathsResponse](https://apis.io/schemas/arkham/arkham-get-risk-score-address-paths-response/)
+- …and 36 more published on APIs.io
 
 #### JSON-LD (1)
 
@@ -210,18 +242,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 47.5** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 43.7** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 49.0 |
-| Contract governance | 4.5 |
-| Operational transparency | 39.5 |
+| Contract quality | 61.5 |
+| Contract governance | 18.2 |
+| Operational transparency | 35.7 |
 | Developer ergonomics | 58.9 |
-| Access clarity | 55.3 |
+| Access clarity | 19.1 |
 
-**Agent readiness 37.6** — agent-ready
+**Agent readiness 40.9** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -231,10 +263,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | documented (partial credit) |
+| Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | documented (partial credit) |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -244,10 +276,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
-| Pagination Ratio | — |
+| Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 21.3** — Securities & Market Data
+**Regulatory alignment 15.7** — Securities & Market Data
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/arkham/](https://apis.io/providers/arkham/).
 
